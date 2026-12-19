@@ -1,84 +1,44 @@
 <div align="center">
-  <a href="https://github.com/nikidimitrow">
-    <img src="https://img.shields.io/badge/Profile-Nikolay%20Dimitrov-blue?style=for-the-badge&logo=github" alt="Nikolay Dimitrov Profile"/>
-  </a>
-  <h1>👋 Hey there! I'm Nikolay Dimitrov (nikidimitrow)</h1>
+  <h1>Nikolay Dimitrow (<code>nikidimitrow</code>)</h1>
+  <p><strong>Principal Software &amp; Systems Architect · Safety-Critical Embedded Systems, Rust &amp; Scientific ML</strong></p>
   <p>
-    🚀 <strong>Automotive Systems Engineer</strong> 🚀<br/>
-    <em>Architecting the Future of Safe & Robust Automotive Systems</em>
+    <a href="https://nikidimitrow.com"><img src="https://img.shields.io/badge/Portfolio-nikidimitrow.com-0369A1?style=flat-square" alt="Portfolio"/></a>
+    <a href="https://orcid.org/0009-0007-4624-1087"><img src="https://img.shields.io/badge/ORCID-0009--0007--4624--1087-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
+    <a href="https://huggingface.co/geo-microanalysis"><img src="https://img.shields.io/badge/Hugging_Face-geo--microanalysis-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+    <a href="https://doi.org/10.5281/zenodo.25277275"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25277275-1682D4?style=flat-square" alt="Zenodo DOI"/></a>
   </p>
 </div>
 
----
-
-      
-<p align="center">
-I specialize in <strong>System Specification</strong> for safety-critical (<strong>ASIL D/B</strong>) <strong>AUTOSAR, RTOS</strong> and <strong>POSIX</strong> based systems. This specialization is complemented by my professional proficiency with essential engineering tools such as <strong>MatLab</strong>, <strong>Robot Operating System (ROS) </strong>, <strong>SolidWorks</strong>, <strong>Altium Designer</strong>, and <strong> AutoCAD</strong>, alongside practical experience in <strong>C</strong>, <strong>C++</strong>, and <strong>Python</strong>. 
+15+ years architecting safety-critical automotive systems (**ISO 26262 ASIL B/D**, **QNX**, **Classic/Adaptive AUTOSAR**, **POSIX**, multi-core **C/C++**, **ASPICE**). In open-source R&amp;D, I build deterministically verified scientific measurement software (**Rust**, **ONNX**, **Python**), license-isolated ML pipelines, and embedded security/safety reference architectures.
 
 ---
 
-## 🛠️ My Core Competencies & Expertise
+### Featured Verified Case Study · `geo-microanalysis` Open SEM-EDS Stack (`v0.2`)
 
-<div align="center">
+> **[Read Full Case Study: Catching a 1,611× Shot-Noise Failure — Count-Invariant Single-Pixel OOD Detection in Fast SEM-EDS Maps](https://nikidimitrow.com/projects/sem-eds-ood-v02/)**
+> · **[Try Live 100% Client-Side Browser Demo (0 bytes uploaded)](https://huggingface.co/spaces/geo-microanalysis/sem-eds-phase-demo)**
 
-| Area                                 | Description                                                                                             | Icons        |
-| :----------------------------------- | :------------------------------------------------------------------------------------------------------ | :----------- |
-| 🛡️ **Safety-Critical Systems**        | Deep expertise in **ASIL D/B** compliant system specification and design.                               | `ASIL D/B`   |
-| 💻 **AUTOSAR & POSIX**               | Proficient in developing and specifying for both AUTOSAR (Classic/Adaptive) and POSIX environments.     | `AUTOSAR` `POSIX` |
-| 🧠 **Multi-Core Architecture**       | Proven ability in designing robust and efficient multi-core solutions for demanding automotive applications. | `SoC` `μC`   |
-| 🎯 **Requirements Engineering**      | Skilled in translating customer requirements into precise and actionable technical specifications.        | `Reqs`       |
-| 🤝 **Technical Leadership & Alignment**| Leading technical discussions and ensuring alignment between engineering teams and OEMs.                  | `Teams` `OEMs`|
-| 🔗 **Integration Strategies**        | Defining and implementing effective system and software integration strategies.                         | `CI/CD`      |
-| ✨ **ASPICE Application**             | Applying ASPICE principles to ensure process quality and continuous improvement.                        | `ASPICE`     |
+| Component | License | Highlights &amp; Independent Verification |
+| :--- | :--- | :--- |
+| **[`semeds-core`](https://github.com/nikidimitrow/semeds-core)** (Rust) | `Apache-2.0` | Zero-C++-dependency ISO 22029 `.msa`/`.csv`/TIFF readers + pure-Rust `ood_nb` (`v0.2`) &amp; `phase_classifier` (`v0.1`); `28/28` tests, `clippy -D warnings`, `7/7` NIST probe parity vs ONNX Runtime. |
+| **[`sem-eds-pipeline`](https://github.com/nikidimitrow/sem-eds-pipeline)** (Python) | `Apache-2.0` | Reproducible curation, `xraydb` calibration drift QA, Binomial Poisson Thinning, pure-ONNX `opset 15` export (`55.4 KiB`), and zero-shot NIST PGM (`doi:10.18434/mds2-2471`) single-pixel validation (**`1.0000`** Chromite AUROC @ `0.00%` FPR, blind Fluorite `CaF₂` discovery). |
+| **[`sem-eds-phase-classifier-v0.2`](https://huggingface.co/geo-microanalysis/sem-eds-phase-classifier-v0.2)** (ONNX) | `Apache-2.0` | Count-invariant Overdispersed-Poisson (Negative Binomial) KL-NMF OOD (`±2.6%` flat across `3,410×` photon counts, `0.182 ms` CPU batch=1) with zero-database unexplained X-ray peak attribution (`peak_energy_keV`). |
+| **[`sem-eds-phase-demo`](https://huggingface.co/spaces/geo-microanalysis/sem-eds-phase-demo)** (Static Space) | `Apache-2.0` | `$0` browser-local demo over 5 real public NIST 2018 4-SDD spectra — toggle `v0.2` vs `v0.1` live at `0.1%` counts and inspect automatic unexplained peak markers. |
+| **[`jeol-sp3-export`](https://github.com/nikidimitrow/jeol-sp3-export)** (Isolated CLI / Space) | `GPL-3.0-or-later` | Lossless JEOL `.asw`/`.SP3`/`.BMP` exporter ([Zenodo DOI](https://doi.org/10.5281/zenodo.25277275)) + bounded-NNLS residual scanner (`eds_scan`), isolated strictly across a file boundary from all `Apache-2.0` downstream code. |
 
-</div>
-
-## 🔧 Technologies, Tools & Programming
-
-I leverage a range of technologies, engineering tools, and programming languages to bring automotive systems to life:
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MatLab-Simulink-orange?style=for-the-badge&logo=mathworks" alt="MatLab"/> 
-  <img src="https://img.shields.io/badge/SolidWorks-3D%20CAD-blue?style=for-the-badge&logo=solidworks" alt="SolidWorks"/> 
-  <img src="https://img.shields.io/badge/Altium%20Designer-PCB%20Design-A5915F?style=for-the-badge&logo=altiumdesigner" alt="Altium Designer"/> 
-  <br/>
-  <img src="https://img.shields.io/badge/C-Programming-A8B9CC?style=for-the-badge&logo=c" alt="C Programming"/> 
-  <img src="https://img.shields.io/badge/C++-Programming-00599C?style=for-the-badge&logo=cplusplus" alt="C++ Programming"/> 
-  <img src="https://img.shields.io/badge/Python-Scripting%20&%20Automation-3776AB?style=for-the-badge&logo=python" alt="Python"/> 
-</p>
+Full Hugging Face Collection: **[JEOL SEM-EDS Open Microanalysis Stack](https://huggingface.co/collections/geo-microanalysis/jeol-sem-eds-open-microanalysis-stack-6b261089240dc30859478e39)**
 
 ---
 
-## 📊 My GitHub Stats
+### Core Engineering Focus
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=nikidimitrow&show_icons=true&theme=radical&rank_icon=github&hide_border=true" alt="nikidimitrow's github stats" />
-  </a>
-  <br/>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikidimitrow&layout=compact&theme=radical&hide_border=true" alt="nikidimitrow's top languages" />
-  </a>
-</p>
-<p align="center"><i>Note: Top languages are only an estimate based on public repositories.</i></p>
+- **Safety-Critical Embedded Architecture:** ISO 26262 (ASIL B/D), QNX, Classic &amp; Adaptive AUTOSAR, POSIX, ASPICE, multi-core C/C++ integration and requirements engineering.
+- **Deterministic Scientific ML &amp; Verification:** Physics-grounded counting statistics (Binomial Poisson Thinning, Negative Binomial deviance), cross-runtime parity (Python `onnxruntime` ↔ pure Rust ↔ client-side JS), CI-enforced GPL/Apache-2.0 boundaries, and zero-leakage external benchmarks.
+- **Embedded Security &amp; Real-Time Safety (Active Reference Stacks):** EU CRA / EN 40000 embedded Linux DevSecOps (Yocto, `dm-verity`, signed FIT, RAUC A/B OTA, SBOM/OpenVEX) and LF Energy SEAPATH (`PREEMPT_RT`/KVM) + formally verified GateMate FPGA safety monitors (SymbiYosys). See [nikidimitrow.com/projects](https://nikidimitrow.com/projects/).
 
 ---
 
-## 📫 Let's Connect!
+### Links &amp; Contact
 
-<p align="center">
-  I'm always open to discussing new challenges, collaborations, or just chatting about the future of automotive tech!
-  <br/><br/>
-  <a href="mailto:[nikidimitrow@gmail.com]">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail" alt="Email Me"/>
-  </a>
-  <!-- You can add other professional links here if you have them (e.g., a personal portfolio website) -->
-</p>
-
----
-
-<div align="center">
-  <p>
-    <em>"The best way to predict the future is to engineer it."</em>
-  </p>
-</div>
+- **Portfolio &amp; Case Studies:** [nikidimitrow.com](https://nikidimitrow.com) · [Contact](https://nikidimitrow.com/contact/)
+- **Scientific Identifiers:** [ORCID (`0009-0007-4624-1087`)](https://orcid.org/0009-0007-4624-1087) · [Hugging Face (`geo-microanalysis`)](https://huggingface.co/geo-microanalysis)
