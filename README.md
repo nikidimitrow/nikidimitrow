@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Nikolay Dimitrow (<code>nikidimitrow</code>)</h1>
-  <p><strong>Edge &amp; Scientific ML Systems Engineer · Rust, ONNX &amp; Deterministic Real-Time Architecture</strong></p>
   <p>
     <a href="https://nikidimitrow.com"><img src="https://img.shields.io/badge/Portfolio-nikidimitrow.com-0369A1?style=flat-square" alt="Portfolio"/></a>
     <a href="https://nikidimitrow.com/assets/cv/Nikolay_Dimitrow_CV.pdf"><img src="https://img.shields.io/badge/CV-1--Page_PDF-0F172A?style=flat-square" alt="CV PDF"/></a>
