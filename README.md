@@ -19,11 +19,15 @@ I'm teaching a model to recognise minerals from electron microscope data. The fi
 
 [Try it](https://huggingface.co/spaces/geo-microanalysis/sem-eds-phase-demo), or read [how it went wrong](https://nikidimitrow.com/projects/sem-eds-ood-v02/).
 
+I'm also building a Linux image for an industrial board, with security that can be tested rather than promised. So far it builds and comes with a list of everything inside. A recipe I depend on was broken, so I [sent a fix](https://github.com/Freescale/meta-freescale-3rdparty/pull/395). The image hasn't met the real board yet.
+
 ## Projects
 
 [sem-eds-pipeline](https://github.com/nikidimitrow/sem-eds-pipeline), [semeds-core](https://github.com/nikidimitrow/semeds-core), [jeol-sp3-export](https://github.com/nikidimitrow/jeol-sp3-export) and [the models](https://huggingface.co/geo-microanalysis). Python and Rust.
 
 There's also [a circuit](https://nikidimitrow.com/projects/) that stops a robot when its software freezes. It works in simulation. The real board is still waiting.
+
+[imx8mp-cra-yocto](https://github.com/nikidimitrow/imx8mp-cra-yocto) is the Linux image. Yocto, for an Olimex i.MX8MP board.
 
 ## Not machine learning
 
