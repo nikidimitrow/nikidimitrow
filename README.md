@@ -19,7 +19,7 @@ I'm teaching a model to recognise minerals from electron microscope data. The fi
 
 [Try it](https://huggingface.co/spaces/geo-microanalysis/sem-eds-phase-demo), or read [how it went wrong](https://nikidimitrow.com/projects/sem-eds-ood-v02/).
 
-I'm also building a Linux image for an industrial board, with security that can be tested rather than promised. So far it builds and comes with a list of everything inside. A recipe I depend on was broken, so I [sent a fix](https://github.com/Freescale/meta-freescale-3rdparty/pull/395). The image hasn't met the real board yet.
+I'm also building a Linux image for an industrial board, with security that can be tested rather than promised. So far it builds and comes with a list of everything inside. A recipe I depend on was broken, so I [sent a fix](https://github.com/Freescale/meta-freescale-3rdparty/pull/395), and it was accepted. The image hasn't met the real board yet.
 
 ## Projects
 
